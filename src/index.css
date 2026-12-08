@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
+  }
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Amiri', 'Traditional Arabic', serif;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+.font-display-ar {
+  font-family: 'Amiri', 'Traditional Arabic', serif;
+}
+
+.font-ui-ar {
+  font-family: 'IBM Plex Sans Arabic', Tahoma, Arial, sans-serif;
+}
+
+.tabular-nums-ar {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ornamental turquoise & gold vertical border inspired by classic Mushaf illumination */
+.mushaf-margin-strip {
+  background-color: #166873;
+  background-image:
+    radial-gradient(circle at 50% 24px, rgba(212, 175, 90, 0.38) 0 8px, transparent 9px),
+    radial-gradient(circle at 50% 24px, transparent 10px, rgba(212, 175, 90, 0.25) 11px 13px, transparent 14px),
+    linear-gradient(180deg, rgba(212, 175, 90, 0.22) 1px, transparent 1px);
+  background-size: 100% 48px;
+}
+
+.dark .mushaf-margin-strip {
+  background-color: #0D4249;
+}
+
+/* Subtle paper grain gradient */
+.parchment-surface {
+  background-color: #F7F1E2;
+  background-image: radial-gradient(ellipse at 50% 0%, rgba(255, 252, 244, 0.7), rgba(240, 230, 208, 0.45));
+}
+
+.dark .parchment-surface {
+  background-color: #122224;
+  background-image: radial-gradient(ellipse at 50% 0%, rgba(25, 48, 52, 0.55), rgba(14, 28, 30, 0.8));
+}
